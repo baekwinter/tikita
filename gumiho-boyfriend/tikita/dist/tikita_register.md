@@ -586,7 +586,7 @@
 본모습 이미지는 4화의 반전이므로 비밀 이미지로 두고 최소 해금 조건을 켜 두세요. 첫 메시지와 썸네일에는 넣지 않습니다.
 
 ## 05 공개여부
-### 스토리 소개 — HTML (17,206자)
+### 스토리 소개 — HTML (17,207자)
 AI는 이 글을 읽지 않습니다. 이미지 주소를 넣었다면 붙여 넣은 뒤 **외부 이미지 가져오기**를 누르세요.
 ```html
 <div style="background:#0d141e;color:#e8edf4;border-radius:16px;padding:10px 10px 22px;margin:0 0 18px">
@@ -597,6 +597,7 @@ AI는 이 글을 읽지 않습니다. 이미지 주소를 넣었다면 붙여 �
     <p style="margin:0 0 8px;font-family:'Gowun Batang','Nanum Myeongjo','Noto Serif KR',serif;font-size:34px;line-height:1.25;color:#7fb2ff">구미호</p>
     <p style="margin:0 0 22px;font-size:11px;letter-spacing:0.32em;color:#6f839e">MY BOYFRIEND IS A GUMIHO</p>
   </div>
+
   <div style="max-width:300px;margin:0 auto;display:grid;gap:8px">
     <div style="border:1px solid #3a5272;background:#14203a;border-radius:8px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px">
       <span style="font-weight:700;letter-spacing:0.12em;color:#f4f7fb">▶ NEW GAME</span>
