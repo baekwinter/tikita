@@ -586,7 +586,7 @@
 본모습 이미지는 4화의 반전이므로 비밀 이미지로 두고 최소 해금 조건을 켜 두세요. 첫 메시지와 썸네일에는 넣지 않습니다.
 
 ## 05 공개여부
-### 스토리 소개 — HTML (17,547자)
+### 스토리 소개 — HTML (18,133자)
 AI는 이 글을 읽지 않습니다. 이미지 주소를 넣었다면 붙여 넣은 뒤 **외부 이미지 가져오기**를 누르세요.
 ```html
 <div style="background:#0d141e;color:#e8edf4;border-radius:16px;padding:10px 10px 22px;margin:0 0 18px">
@@ -696,12 +696,12 @@ AI는 이 글을 읽지 않습니다. 이미지 주소를 넣었다면 붙여 �
   </table>
   <div style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0">
     <div style="flex:1 1 200px;min-width:0;background:#ebe5da;border-radius:10px;padding:10px 12px">
-
+<img class="intro-html-img" src="https://auth.tikita.ai/storage/v1/object/public/avatars/character-library/ef16e242-52ed-4afd-83cd-bb1190875e38/user-0dc25549-15c6-40d7-9d19-fe4849050f68.webp" alt="" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px;margin:0 0 10px">
       <p style="margin:0;font-weight:700;color:#2a2622">윤서 <span style="font-weight:400;font-size:12px;color:#8a8076">조력자</span></p>
       <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:#4a433c">소개팅을 주선한 지인. 북담 상인회와 황궁 행사를 잇는다.</p>
     </div>
     <div style="flex:1 1 200px;min-width:0;background:#ebe5da;border-radius:10px;padding:10px 12px">
-
+<img class="intro-html-img" src="https://auth.tikita.ai/storage/v1/object/public/avatars/character-library/ef16e242-52ed-4afd-83cd-bb1190875e38/user-85c0a886-04fa-42a6-af03-9f00c6139ebf.webp" alt="" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px;margin:0 0 10px">
       <p style="margin:0;font-weight:700;color:#2a2622">흰 탈 <span style="font-weight:400;font-size:12px;color:#8a8076">面客 · ???</span></p>
       <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:#4a433c">가면의 밤에만 나타나 사탕을 내미는, 얼굴 없는 무언가.</p>
     </div>
